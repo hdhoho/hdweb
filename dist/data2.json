@@ -504,6 +504,14 @@
     "description": "微軟官方免費系統管理工具，提供垃圾清理、儲存空間管理及效能監控。"
   },
   {
+    "imageName": "FluentCleaner.png",
+    "category": "系統清理",
+    "image": "images/FluentCleaner.png",
+    "link": "https://builtbybel.github.io/FluentCleaner/",
+    "title": "FluentCleaner",
+    "description": "免費開源的 Windows 系統清理工具，採用現代化 WinUI 3 介面與 Winapp2 規則庫，無廣告且無追蹤。"
+  },
+  {
     "imageName": "LINE.png",
     "category": "即時傳訊",
     "image": "images/LINE.png",
@@ -686,6 +694,22 @@
     "link": "https://kopia.io/",
     "title": "Kopia",
     "description": "開源加密備份工具，支援快照、去重、壓縮及本機與雲端儲存。"
+  },
+  {
+    "imageName": "HasleoBackupSuite.png",
+    "category": "備份軟體",
+    "image": "images/HasleoBackupSuite.png",
+    "link": "https://www.easyuefi.com/tw/backup-software/backup-suite-free.html",
+    "title": "Hasleo Backup Suite",
+    "description": "專為 Windows 設計的系統備份與磁碟複製軟體，支援完整、增量備份及 WinPE 救援開機碟建立。"
+  },
+  {
+    "imageName": "AshampooBackupFREE.png",
+    "category": "備份軟體",
+    "image": "images/AshampooBackupFREE.png",
+    "link": "https://www.ashampoo.com/en-us/backup-free",
+    "title": "Ashampoo Backup FREE",
+    "description": "專為 Windows 設計的免費備份軟體，支援系統、硬碟增量備份與內建開機救援還原功能。"
   },
   {
     "imageName": "Rufus.png",
@@ -899,7 +923,7 @@
     "imageName": "Figma.png",
     "category": "繪圖軟體",
     "image": "images/Figma.png",
-    "link": "https://www.figma.com/",
+    "link": "https://www.figma.com/downloads/",
     "title": "Figma",
     "description": "雲端協作設計工具，支援UI／UX設計、向量繪圖、互動原型製作及多人即時協作。"
   },
@@ -1022,6 +1046,38 @@
     "link": "https://concat.standalones.org/",
     "title": "Concat",
     "description": "免費開源跨平台影片剪輯軟體，支援多軌剪輯、自動字幕、語音合成、背景移除及4K輸出。"
+  },
+  {
+    "imageName": "MKVToolNix.png",
+    "category": "影片剪輯",
+    "image": "images/MKVToolNix.png",
+    "link": "https://mkvtoolnix.download/",
+    "title": "MKVToolNix",
+    "description": "免費開源的跨平台多媒體處理工具，能無損封裝、合併、分割與提取 MKV 影音及字幕軌道。"
+  },
+  {
+    "imageName": "SubtitleEdit.png",
+    "category": "影片剪輯",
+    "image": "images/SubtitleEdit.png",
+    "link": "https://www.nikse.dk/",
+    "title": "Subtitle Edit",
+    "description": "免費開源的跨平台字幕軟體，支援時間軸對齊、格式轉換與 AI 語音生成。"
+  },
+  {
+    "imageName": "HandBrake.png",
+    "category": "影片剪輯",
+    "image": "images/HandBrake.png",
+    "link": "https://handbrake.fr/",
+    "title": "HandBrake",
+    "description": "免費開源的跨平台影片轉檔工具，能將幾乎所有影音格式壓縮轉換為 MP4、MKV 等主流編碼。"
+  },
+  {
+    "imageName": "XMediaRecode.png",
+    "category": "影片剪輯",
+    "image": "images/XMediaRecode.png",
+    "link": "https://www.xmedia-recode.de/download-64bit.php",
+    "title": "XMedia Recode",
+    "description": "免費的 Windows 全能影音轉檔軟體，支援幾乎所有主流格式、GPU 硬體加速及無損串流複製功能。"
   },
   {
     "imageName": "VisualStudio.png",
